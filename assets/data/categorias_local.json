@@ -1,0 +1,9 @@
+{
+  "versao": "local",
+  "categorias": [
+    { "id": "salario", "nome": "Salário", "tipo": "receita" },
+    { "id": "outras_receitas", "nome": "Outras receitas", "tipo": "receita" },
+    { "id": "alimentacao", "nome": "Alimentação", "tipo": "despesa" },
+    { "id": "outras_despesas", "nome": "Outras despesas", "tipo": "despesa" }
+  ]
+}

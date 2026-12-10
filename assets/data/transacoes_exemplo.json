@@ -1,0 +1,9 @@
+{
+  "observacao": "Valores em centavos. Saldo esperado após carregar: 390500 (R$ 3.905,00).",
+  "transacoes": [
+    { "id": 1, "tipo": "receita", "categoria": "salario", "descricao": "Salário novembro", "valor_centavos": 420000, "data": "2026-11-01", "recorrente": true, "comprovante": null },
+    { "id": 2, "tipo": "despesa", "categoria": "alimentacao", "descricao": "Mercado Bom Preço", "valor_centavos": 10000, "data": "2026-11-02", "recorrente": false, "comprovante": "comprovantes/comprovante_mercado.jpg" },
+    { "id": 3, "tipo": "despesa", "categoria": "transporte", "descricao": "Combustível", "valor_centavos": 15000, "data": "2026-11-02", "recorrente": false, "comprovante": null },
+    { "id": 4, "tipo": "despesa", "categoria": "alimentacao", "descricao": "Almoço", "valor_centavos": 4500, "data": "2026-11-05", "recorrente": false, "comprovante": null }
+  ]
+}
