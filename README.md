@@ -14,7 +14,7 @@ INSTRUÇÕES PARA TESTAR O PROJETO.
 ### 2 ETAPA
     Se você está nessa etapa, provavelmente não tem o Node instalado em seu PC, nessa etapa irei intruir-lhe para a instalação.
 
-    - Entre no site [NodeJs](https://nodejs.org/pt-br)
+    - Entre no site [Node](https://nodejs.org/pt-br "Node Js instalador")
     - No site, clique no botão de download. 
     - Deixe a versão padrão que está configurada (26+ LTS) se não, abra o seletor, e escolha uma versão 18+ LTS
     - Clique no "Instalador do windows (msi)" e aguarde o download. 
