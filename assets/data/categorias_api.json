@@ -1,0 +1,13 @@
+{
+  "versao": "2026.12",
+  "categorias": [
+    { "id": "salario", "nome": "Salário", "tipo": "receita" },
+    { "id": "freelance", "nome": "Freelance", "tipo": "receita" },
+    { "id": "outras_receitas", "nome": "Outras receitas", "tipo": "receita" },
+    { "id": "alimentacao", "nome": "Alimentação", "tipo": "despesa" },
+    { "id": "transporte", "nome": "Transporte", "tipo": "despesa" },
+    { "id": "moradia", "nome": "Moradia", "tipo": "despesa" },
+    { "id": "lazer", "nome": "Lazer", "tipo": "despesa" },
+    { "id": "saude", "nome": "Saúde", "tipo": "despesa" }
+  ]
+}
